@@ -2,6 +2,8 @@
 
 School project: a small website about the first-generation Pokémon. All data comes live from the [PokéAPI](https://pokeapi.co). The site itself is in German.
 
+> **Note:** This is an early school project from my 2nd year at HTL Spengergasse (2024/25), when we were just learning HTML, CSS and JavaScript. It's left as it was handed in, so the code and design are still beginner-level.
+
 ![Pokémon list](docs/pokemon-list.png)
 
 ## Features
